@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title data-i18n="titulo">Seu Progresso!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <header class="dashboard-header">
+    <img src="assets/mascote-comemorando.png" alt="Mascote comemorando" class="mascote" />
+    <h1 id="titulo-dashboard" data-i18n="titulo">Seu Progresso!</h1>
+  </header>
+  <main>
+    <section class="dashboard-cards" aria-label="Progresso da criança">
+      <div class="card card-jogos" tabindex="0" aria-label="Jogos jogados">
+        <i class="bi bi-controller"></i>
+        <span class="card-value" id="jogosValor">12</span>
+        <span class="card-label" data-i18n="jogos">Jogos jogados</span>
+      </div>
+      <div class="card card-conquistas" tabindex="0" aria-label="Conquistas">
+        <i class="bi bi-award"></i>
+        <span class="card-value" id="conquistasValor">5</span>
+        <span class="card-label" data-i18n="conquistas">Conquistas</span>
+      </div>
+      <div class="card card-atividade" tabindex="0" aria-label="Última atividade">
+        <i class="bi bi-calendar-check"></i>
+        <span class="card-value" id="atividadeValor">Hoje</span>
+        <span class="card-label" data-i18n="atividade">Última atividade</span>
+      </div>
+      <div class="card card-tempo" tabindex="0" aria-label="Tempo total">
+        <i class="bi bi-clock"></i>
+        <span class="card-value" id="tempoValor">2h 30min</span>
+        <span class="card-label" data-i18n="tempo">Tempo total</span>
+      </div>
+    </section>
+    <section class="dashboard-graph" aria-label="Gráfico de progresso">
+      <canvas id="progressChart" aria-label="Gráfico de barras do progresso"></canvas>
+    </section>
+    <div class="mascote-balao">
+      <img src="assets/mascote-comemorando.png" alt="Mascote comemorando" />
+      <span id="balao-dashboard" data-i18n="balao">Parabéns! Olhe suas conquistas!</span>
+    </div>
+    <nav class="dashboard-nav">
+      <button onclick="window.location.href='settings.html'" aria-label="Ir para ajustes" class="btn-nav" id="btnAjustes">
+        <i class="bi bi-gear"></i> <span data-i18n="ajustes">Ajustes</span>
+      </button>
+    </nav>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

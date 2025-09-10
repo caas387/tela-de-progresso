@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Ajustes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/settings.css">
+  <style>
+    .avatar-options { display: flex; gap: 1em; justify-content: center; margin: 1em 0; }
+    .avatar-option { border: 3px solid #fff; border-radius: 50%; width: 64px; height: 64px; cursor: pointer; transition: border 0.2s, transform 0.2s; object-fit: cover; }
+    .avatar-option.selected, .avatar-option:focus { border: 3px solid #43cea2; transform: scale(1.1); outline: 2px solid #2193b0; }
+  </style>
+</head>
+<body>
+  <header class="settings-header">
+    <img src="assets/mascote-sorrindo.png" alt="Mascote sorrindo" class="mascote" />
+    <h1 id="titulo-ajustes">Ajustes</h1>
+  </header>
+  <main>
+    <section class="avatar-section">
+      <img src="assets/avatar1.png" alt="Avatar atual" class="avatar-grande" id="avatarAtual" />
+      <button class="avatar-edit-btn" aria-label="Trocar avatar" tabindex="0" id="btnTrocarAvatar">
+        <i class="bi bi-pencil-fill"></i>
+      </button>
+    </section>
+    <div class="avatar-options" id="avatarOptions" style="display:none;">
+      <img src="assets/avatar1.png" alt="Avatar 1" class="avatar-option" tabindex="0" data-avatar="avatar1.png">
+      <img src="assets/avatar2.png" alt="Avatar 2" class="avatar-option" tabindex="0" data-avatar="avatar2.png">
+      <img src="assets/avatar3.png" alt="Avatar 3" class="avatar-option" tabindex="0" data-avatar="avatar3.png">
+    </div>
+    <section class="switches-section">
+      <label class="switch switch-azul" tabindex="0">
+        <input type="checkbox" id="modoCalmo" aria-label="Ativar modo calmo">
+        <span class="slider"></span>
+        <i class="bi bi-moon"></i> <span data-i18n="modoCalmo">Modo calmo</span>
+      </label>
+      <label class="switch switch-amarelo" tabindex="0">
+        <input type="checkbox" id="coresVibrantes" aria-label="Ativar cores vibrantes">
+        <span class="slider"></span>
+        <i class="bi bi-palette"></i> <span data-i18n="coresVibrantes">Cores vibrantes</span>
+      </label>
+      <label class="switch switch-verde" tabindex="0">
+        <input type="checkbox" id="som" aria-label="Ativar som">
+        <span class="slider"></span>
+        <i class="bi bi-volume-up-fill"></i> <span data-i18n="som">Som</span>
+      </label>
+    </section>
+    <section class="idioma-section">
+      <label for="idioma"><i class="bi bi-translate"></i> <span data-i18n="idioma">Idioma:</span></label>
+      <select id="idioma" aria-label="Selecionar idioma">
+        <option value="pt-br">Português</option>
+        <option value="en">English</option>
+      </select>
+    </section>
+    <div class="mascote-balao">
+      <img src="assets/mascote-sorrindo.png" alt="Mascote sorrindo" />
+      <span id="balao-ajustes">Você pode mudar tudo aqui quando quiser!</span>
+    </div>
+    <nav class="settings-nav">
+      <button onclick="window.location.href='dashboard.html'" aria-label="Voltar ao progresso" class="btn-nav" id="btnVoltar">
+        <i class="bi bi-arrow-left"></i> <span data-i18n="voltar">Voltar</span>
+      </button>
+    </nav>
+  </main>
+  <script src="js/settings.js"></script>
+</body>
+</html>
